@@ -1,0 +1,60 @@
+{
+  "name": "dsh-ru-tools",
+  "version": "1.0.0",
+  "description": "Русские инструменты в композере DeepSeek Harness: исправление раскладки, проверка орфографии и транслит — один клик, без ключей API.",
+  "type": "module",
+  "license": "MIT",
+  "author": {
+    "name": "Aeroflot2021",
+    "url": "https://github.com/Aeroflot2021"
+  },
+  "homepage": "https://github.com/Aeroflot2021/dsh-ru-tools#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aeroflot2021/dsh-ru-tools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Aeroflot2021/dsh-ru-tools/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "docs",
+    "icon.svg",
+    "locale"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "russian",
+    "ru",
+    "keyboard-layout",
+    "spellcheck",
+    "grammar",
+    "translit",
+    "tools",
+    "composer"
+  ],
+  "private": false
+}

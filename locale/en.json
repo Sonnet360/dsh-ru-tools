@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Russian text tools",
+    "description": "Composer toolbox for Russian text: wrong-keyboard-layout fix, Russian spelling check and transliteration. No API keys required.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,4 @@
+- insert:
+    - id: ru-tools
+      name: 'dsh-ru-tools'
+      config: {}
